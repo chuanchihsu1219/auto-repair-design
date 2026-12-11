@@ -1,0 +1,21 @@
+# Copy to sources.local.toml (gitignored) and point at your own records.
+
+[projects.monitor]
+name = "Job-board monitor"
+family = "Acquire (scraper)"
+collector = "job_board_monitor"
+name_zh = "職缺網站監測"
+family_zh = "擷取（爬蟲）"
+case_study = "docs/case-studies/job-board-monitor.md"
+store = "C:/path/to/repairs.sqlite"
+live_since = "2026-12-03"
+
+[projects.collector]
+name = "Utility-app collector"
+family = "Acquire (app automation)"
+collector = "app_collector"
+name_zh = "公用事業 App 收集器"
+family_zh = "擷取（App 自動化）"
+case_study = "docs/case-studies/utility-app-collector.md"
+live_since = "2026-12-11"
+state = "C:/path/to/project/.runtime/repair/state.json"

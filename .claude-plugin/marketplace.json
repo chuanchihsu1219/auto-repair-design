@@ -1,0 +1,12 @@
+{
+  "name": "auto-repair-design",
+  "description": "Auto-repair design skill for Claude Code",
+  "owner": { "name": "chuanchihsu1219" },
+  "plugins": [
+    {
+      "name": "auto-repair-design",
+      "source": "./",
+      "description": "Design an agent auto-repair loop for programs that run unattended."
+    }
+  ]
+}

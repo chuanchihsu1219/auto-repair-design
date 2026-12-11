@@ -1,0 +1,8 @@
+{
+  "name": "auto-repair-design",
+  "description": "Design an agent auto-repair loop for programs that run unattended: intent and trade-off questions first, then a complete spec and a REPAIR.md.",
+  "version": "0.1.0",
+  "author": { "name": "chuanchihsu1219" },
+  "license": "MIT",
+  "keywords": ["self-healing", "auto-repair", "auto-remediation", "agents", "reliability"]
+}

@@ -1,0 +1,8 @@
+# Personal defaults and private data sources stay local
+skills/auto-repair-design/local/*
+!skills/auto-repair-design/local/preferences.example.md
+scripts/sources.local.toml
+__pycache__/
+*.pyc
+results/.drafts/
+scripts/privacy-terms.local.txt
